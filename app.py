@@ -1,10 +1,16 @@
 import gradio as gr
 from huggingface_hub import InferenceClient
+import os
+
+
 
 """
 For more information on `huggingface_hub` Inference API support, please check the docs: https://huggingface.co/docs/huggingface_hub/v0.22.2/en/guides/inference
 """
-client = InferenceClient("HuggingFaceH4/zephyr-7b-beta")
+client = InferenceClient(
+    model="HuggingFaceH4/zephyr-7b-beta",
+    token=os.getenv("HUGGINGFACEHUB_API_TOKEN")
+)
 
 
 def respond(
