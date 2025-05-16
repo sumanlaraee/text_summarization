@@ -96,7 +96,10 @@ def summarize_ner(text): # I implemented the validation step here because the mo
     """
     word_count = len(text.split())
     if word_count <100:
-        return "⚠️ Please enter at least 100 words."
+        return {
+        "text": "⚠️ Please enter at least 100 words to use the summarizer.",
+        "entities": []
+        }
     else:
         summarized = get_completion(text)
         # remember I don't have to define a summarization function because the default mode is summarization
