@@ -108,7 +108,7 @@ def summarize_ner(text): # I implemented the validation step here because the mo
             summarized = summarized[0]['summary_text']
         else:
             return {
-                "text": "⚠️ Unexpected response from summarize.",
+                "text": f"⚠️ Unexpected response from summarize. {summarized}",
                 "entities": []
             }
 
