@@ -108,7 +108,7 @@ def summarize_ner(text): # I implemented the validation step here because the mo
             summarized = summarized[0]['summary_text']
         else:
             return {
-                "text": f"⚠️ Unexpected response from summarize. {summarized}",
+                "text": f"⚠️ Try Again Next Month. {summarized}", # This is to handle whenever, I have used up my free inference credits
                 "entities": []
             }
 
