@@ -6,6 +6,8 @@ import requests, json
 import os
 import gradio as gr
 
+from dotenv import load_dotenv
+load_dotenv()
 
 
 # load api key and endpoints
